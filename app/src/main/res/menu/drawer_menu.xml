@@ -1,0 +1,8 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_inicio" android:icon="@drawable/iniciop" android:title="Inicio" />
+    <item android:id="@+id/nav_pacientes" android:icon="@drawable/pacientes" android:title="Pacientes" />
+    <item android:id="@+id/nav_consultas" android:icon="@drawable/consultas" android:title="Consultas" />
+    <item android:id="@+id/nav_usuarios" android:icon="@drawable/usuarios" android:title="Usuarios" />
+    <item android:id="@+id/nav_perfil" android:icon="@drawable/perfil" android:title="Perfil" />
+    <item android:id="@+id/nav_logout" android:icon="@drawable/cerrarsesion" android:title="Cerrar Sesión" />
+</menu>

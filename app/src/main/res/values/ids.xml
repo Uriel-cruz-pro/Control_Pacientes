@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <item name="tvRolBienvenida" type="id" />
+    <item name="etNombrePerfil" type="id" />
+    <item name="etCorreoPerfil" type="id" />
+    <item name="tvRolPerfil" type="id" />
+    <item name="etPasswordActual" type="id" />
+    <item name="etPasswordNueva" type="id" />
+    <item name="etPasswordConfirmar" type="id" />
+    <item name="btnGuardarPerfil" type="id" />
+    <item name="btnCancelarPerfil" type="id" />
+    <item name="recyclerPacientes" type="id" />
+    <item name="recyclerNoticias" type="id" />
+    <item name="progressBar" type="id" />
+    <item name="recyclerUsuarios" type="id" />
+    <item name="tvRol" type="id" />
+    <item name="tvDescripcion" type="id" />
+    <item name="tvFecha" type="id" />
+    <item name="txtNombre" type="id" />
+    <item name="txtRol" type="id" />
+    <item name="recyclerConsultas" type="id" />
+    <item name="tvEnlace" type="id" />
+    <item name="fragment_container" type="id" />
+    <item name="tvContrasena" type="id" />
+
+</resources>

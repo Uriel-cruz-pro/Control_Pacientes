@@ -1,0 +1,128 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Encabezado -->
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Perfil"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Avatar -->
+        <ImageView
+            android:id="@+id/imgAvatar"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/baseline_account_circle_24"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/esquinasredondas"
+            android:scaleType="centerCrop" />
+
+        <Button
+            android:id="@+id/btnCambiarFoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cambiar foto"
+            android:textColor="@color/purple_500"
+            android:background="@android:color/transparent"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Información Personal -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Información Personal"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/edtNombre"
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/esquinasredondas"
+            android:enabled="false"
+            android:hint="Nombre completo"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/edtCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="39dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/esquinasredondas"
+            android:enabled="false"
+            android:hint="Correo electrónico"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/edtRol"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/esquinasredondas"
+            android:enabled="false"
+            android:hint="Rol" />
+
+        <!-- Contraseña -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="41dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/esquinasredondas"
+            android:text="Contraseña"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/edtContrasena"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/esquinasredondas"
+                android:enabled="false"
+                android:hint="Contraseña actual"
+                android:inputType="textPassword"
+                android:paddingEnd="40dp" />
+
+            <ImageView
+                android:id="@+id/btnMostrarContra"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_eye"
+                android:padding="4dp"
+                android:layout_marginEnd="8dp" />
+        </RelativeLayout>
+
+        <!-- Botón Editar -->
+        <Button
+            android:id="@+id/btnEditar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/purple_500"
+            android:text="Editar"
+            android:textColor="@color/white" />
+    </LinearLayout>
+</ScrollView>
